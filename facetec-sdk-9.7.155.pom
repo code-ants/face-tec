@@ -4,6 +4,6 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>code-ants</groupId>
   <artifactId>face-tec</artifactId>
-  <version>9.7.95</version>
+  <version>9.7.155</version>
   <packaging>aar</packaging>
 </project>
