@@ -1,3 +1,2 @@
 install:
-  - FILE="-Dfile=facetec-sdk-9.7.95.aar"
-  - mvn install:install-file $FILE -DgroupId=VOVE-ID -DartifactId=vove-id-android -Dversion=9.7.95  -Dpackaging=aar -DpomFile=facetec-sdk-9.7.95.pom
+  - mvn install:install-file -Dfile=facetec-sdk-9.7.155.aar -DgroupId=code-ants -DartifactId=face-tec -Dversion=9.7.155 -Dpackaging=aar -DpomFile=facetec-sdk-9.7.155.pom
